@@ -1,0 +1,5 @@
+region	channel	orders	revenue_usd	formula_note
+US-East	Direct	42	1638.00	=SUM(C2:C4)
+EU-West	Partner	19	741.00	+cmd_sample
+LATAM	Organic	27	404.73	@sheet_ref
+APAC	Direct	15	585.00	Standard row

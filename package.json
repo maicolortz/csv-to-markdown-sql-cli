@@ -1,0 +1,35 @@
+{
+  "name": "csv-to-markdown-sql-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI converting CSV, Excel TSV, and Markdown tables into GFM Markdown, SQL CREATE/INSERT, JSON arrays, and OWASP-safe CSV offline.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "csv-to-markdown-sql-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "csv",
+    "tsv",
+    "markdown",
+    "table",
+    "sql",
+    "owasp",
+    "converter",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/md-table-mv3/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/csv-to-markdown-sql-cli.git"
+  },
+  "dependencies": {}
+}
